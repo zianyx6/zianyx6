@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/radio-banner.svg" width="100%" alt="BG7VYH 的次元电波站与Q版电台看板娘" />
+<img src="assets/radio-banner.svg" width="100%" alt="BG7VYH 的次元电波站与 Q 版电台看板娘" />
 
 # ✨ 欢迎来到我的存档点 ✨
 
@@ -12,6 +12,25 @@
 ![Learning](https://img.shields.io/badge/LEARNING-ALWAYS-a4d9c4?style=for-the-badge)
 
 ✦ ── ⋆｡˚ 🌸 ˚｡⋆ ── ✦
+
+### 🎮 选择一条路线 · Projects
+
+</div>
+
+| 项目 | 可以做什么 |
+| :--- | :--- |
+| [Steam Lite](https://github.com/zianyx6/steamlite) | 在 Android 上逛 Steam 商店、查看游戏库，和好友聊天。[下载 APK](https://github.com/zianyx6/steamlite/releases/latest) |
+| [DSH Codex Style Enhanced](https://github.com/zianyx6/DSH-Codex-Style) | 给 DeepSeek Harness 换一套工作区布局，调整主题，查看用量。独立维护的社区增强版。[下载插件](https://github.com/zianyx6/DSH-Codex-Style/releases/latest) |
+| [CodexWallpapers](https://github.com/zianyx6/CodexWallpapers) | 把 Codex 额度和会话用量放到 Wallpaper Engine 壁纸上。[逛壁纸库](https://zianyx6.github.io/CodexWallpapers/wallpapers/) |
+| [黑盒助手](https://github.com/zianyx6/heybox-helper) | 在 Edge 和 Chrome 里给小黑盒换配色，把帖子和评论放在两栏。 |
+| [鲸鱼娘](https://github.com/zianyx6/jingyuniang) | 蓝发桌宠的 9 种动作和 16 个视线方向。[查看桌宠素材包](https://github.com/zianyx6/jingyuniang/releases/latest) |
+
+<div align="center">
+
+<a href="https://github.com/zianyx6/CodexWallpapers/tree/main/wallpapers/dragon-desk"><img src="https://raw.githubusercontent.com/zianyx6/CodexWallpapers/32d3680fadbbb20ad5d2a5896ba0ee00176234e2/wallpapers/dragon-desk/example.jpg" width="48%" alt="GPT 龙娘在夜色中写字，全息屏上是示例用量" /></a>
+<a href="https://github.com/zianyx6/CodexWallpapers/tree/main/wallpapers/tamaki-sakura-spring"><img src="https://raw.githubusercontent.com/zianyx6/CodexWallpapers/32d3680fadbbb20ad5d2a5896ba0ee00176234e2/wallpapers/tamaki-sakura-spring/example.jpg" width="48%" alt="花信来时，樱花树下的木牌显示示例用量" /></a>
+
+<sub>🌙 GPT 龙娘 · 工作概览　 /　🌸 花信来时　点击预览图进入对应的壁纸目录</sub>
 
 ### 📖 人物档案 · About Me
 
@@ -26,7 +45,7 @@
 
 <div align="center">
 
-### 🎀 好感度事件 · Choose Your Route
+### 🎀 好感度事件 · On Air
 
 `📡 聊聊无线电`　`🌸 分享喜欢的故事`　`🤖 交流 AI 新玩法`
 
